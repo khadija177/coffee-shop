@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    background: #f6f1eb;
+}
+
+/* NAV */
+.navbar {
+    background: #3b2f2f;
+}
+
+/* HERO */
+.hero {
+    height: 300px;
+    background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    position:relative;
+}
+
+.hero::after {
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero-text {
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+/* CARD */
+.card {
+    border:none;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover {
+    transform:scale(1.03);
+}
+
+.card img {
+    height:180px;
+    object-fit:cover;
+}
+
+.btn-add {
+    background:#6b3e26;
+    color:white;
+}
